@@ -66,7 +66,7 @@ Los botones serian:
 
 Sería recomendable mapear también teclas, como alternativa, en caso de algún imprevisto.
 
-7. Los juegos deben ser 2D **exclusivamente** y deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
+7. Los juegos **sugerimos sean en 2D** en lo posible. Deben estar preparados para jugarse con 1 palanca de direcciones y 2 botones solamente:
 
 ![image](https://user-images.githubusercontent.com/22467336/179871535-c75bef74-059a-4bc8-b41a-0228f6ab310c.png)
 
