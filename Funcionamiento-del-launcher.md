@@ -24,6 +24,24 @@ Los juegos deben tener la siguiente estructura:
 
 ![image](https://user-images.githubusercontent.com/111393321/186832067-a78fa12c-ab59-47a8-b9d5-79cfbddc81b6.png)
 
+# Ejecutando el launcher
+
+![image](https://user-images.githubusercontent.com/111393321/186832661-dc9d1a19-adea-4c92-a806-db1970c5e38e.png)
+
+El launcher posee diferentes partes:
+
+1. Nombre del jugador y las vidas asignadas a esa partida.
+2. Leaderboard, con el _TOP 10_ de los jugadores de la ejecución actual.
+3. Listado de juegos reconocidos por el launcher.
+
+# Ciclo de una partida
+
+1. El jugador XXX introduce su nombre. Automáticamente, se le asignan vidas.
+2. Se ejecuta un juego que el jugador seleccione o al azar, dependiendo la configuración.
+3. Si el jugador pierde, el juego se cierra y se le resta 1 vida. [**Continúa en punto #5**]
+4. Si el jugador gana, el juego se cierra y se le suman puntos (también configurable). [**Continúa en punto #5**]
+5. Si el jugador se queda sin vidas, volvemos al **punto #1**. Caso contrario, sigue jugando indefinidamente.
+
 
 
 
