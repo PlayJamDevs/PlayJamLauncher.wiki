@@ -6,4 +6,4 @@
 
 ### Esta wiki **detalla el funcionamiento del Launcher**, exlcusivamente.
 
-Si estás aca porque te interesa sumarte como desarrollador para el launcher, el repositorio es [este](https://github.com/PlayJamDevs/playjamgames).
+Si estás acá porque te interesa sumarte haciendo videojuegos, el repositorio es [este](https://github.com/PlayJamDevs/playjamgames).
